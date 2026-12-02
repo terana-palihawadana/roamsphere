@@ -144,7 +144,7 @@ h3 {
 /* Hero */
 .hero {
     min-height: 85vh;
-    background: url("../assets/images/hero-home.png") center/cover no-repeat;
+    background: url("../assets/images/hero-home.jpg") center/cover no-repeat;
 }
 
 .hero-overlay {
